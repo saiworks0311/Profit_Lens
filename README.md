@@ -101,5 +101,5 @@ profitlens/
 
 ## About
 
-**[Your Name]** | Data Analyst | Bengaluru, India
+**Sai Divyashree.B** | Data Analyst | Bengaluru, India
 [LinkedIn](www.linkedin.com/in/saidivyashree-bandi) · [Email](saidivyashree.0311@gmail.com)
